@@ -286,12 +286,12 @@
       "languages": [
         {
           "name": "Nix",
-          "size": 327901,
+          "size": 331437,
           "color": "#7e7eff"
         },
         {
           "name": "Shell",
-          "size": 37955,
+          "size": 42638,
           "color": "#89e051"
         },
         {
@@ -300,7 +300,7 @@
           "color": "#000080"
         }
       ],
-      "lines_changed": 19761,
+      "lines_changed": 22012,
       "views": 0,
       "private": false
     },
@@ -514,7 +514,7 @@
       "stars": 0,
       "forks": 0,
       "languages": [],
-      "lines_changed": 3446,
+      "lines_changed": 3822,
       "views": 0,
       "private": false
     },
@@ -797,7 +797,7 @@
   ],
   "repo_contributions": 30,
   "issue_contributions": 19,
-  "commit_contributions": 603,
+  "commit_contributions": 613,
   "pr_contributions": 30,
   "review_contributions": 8
 }
