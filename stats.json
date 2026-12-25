@@ -481,12 +481,12 @@
         },
         {
           "name": "Lua",
-          "size": 23737,
+          "size": 28728,
           "color": "#000080"
         },
         {
           "name": "Typst",
-          "size": 7272,
+          "size": 8060,
           "color": "#239dad"
         },
         {
@@ -505,7 +505,7 @@
           "color": "#663399"
         }
       ],
-      "lines_changed": 13770,
+      "lines_changed": 14198,
       "views": 0,
       "private": false
     },
@@ -797,7 +797,7 @@
   ],
   "repo_contributions": 30,
   "issue_contributions": 19,
-  "commit_contributions": 613,
+  "commit_contributions": 614,
   "pr_contributions": 30,
   "review_contributions": 8
 }
