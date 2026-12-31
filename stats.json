@@ -786,12 +786,12 @@
       "languages": [
         {
           "name": "Python",
-          "size": 298768,
+          "size": 387802,
           "color": "#3572A5"
         },
         {
           "name": "GDScript",
-          "size": 68695,
+          "size": 71421,
           "color": "#355570"
         }
       ],
